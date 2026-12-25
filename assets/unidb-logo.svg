@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">UNIDB emblem</title>
+  <circle cx="50" cy="50" r="47" fill="#071e38" stroke="#a8bfd2" stroke-width="3"/>
+  <circle cx="50" cy="50" r="36" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M50 19c-15 12-22 21-22 31 0 15 10 27 22 31 12-4 22-16 22-31 0-10-7-19-22-31z" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M28 50h44M50 19v62M34 35h32M34 65h32" fill="none" stroke="#8eb8d8" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="7" fill="#fff"/>
+</svg>
